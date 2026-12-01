@@ -8,9 +8,9 @@ In this session we are demonstrating an example of rapid implementation of anoma
 As a result, you will be able to develop an Anomaly Detection use case and generate a library to be integrated within embedded application of STM32 MCU.
 
 ## Prerequisites
-- STEWAL-STWINKT1B board
+- [STEVAL-STWINKT1B](https://www.st.com/en/evaluation-tools/steval-stwinbx1.html) board
 - 2x type A to type B micro USB cables (one of them about 100cm or longer)
-- Laptop PC running Windows® 7, 8, 10 or 11 with administrator rights and with preinstalled NanoEdge AI Studio and materials
+- PC running Windows® with administrator rights and with preinstalled [NanoEdge AI Studio](https://www.st.com/en/development-tools/nanoedgeaistudio.html) and materials
 
 ## MOOC link 
 https://www.youtube.com/playlist?list=PLnMKNibPkDnEyYjbDNMEh9EgyHnEbdfXl
